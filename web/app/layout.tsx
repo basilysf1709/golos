@@ -7,7 +7,7 @@ import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
-const siteUrl = "https://golos.sh";
+const siteUrl = "https://www.golos.sh";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -68,7 +68,7 @@ const jsonLd = {
   },
   description:
     "A free, open-source alternative to WisprFlow. Hold a hotkey, speak, release — your words get pasted. macOS CLI powered by Deepgram.",
-  url: "https://golos.sh",
+  url: "https://www.golos.sh",
   downloadUrl: "https://github.com/basilysf1709/golos",
   author: {
     "@type": "Person",

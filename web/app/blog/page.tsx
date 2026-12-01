@@ -5,22 +5,22 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Updates, guides, and tips from the Golos team — the free, open-source voice-to-text CLI for macOS.",
-  alternates: { canonical: "https://golos.sh/blog" },
+  alternates: { canonical: "https://www.golos.sh/blog" },
   openGraph: {
     title: "Blog | Golos",
     description:
       "Updates, guides, and tips from the Golos team.",
-    url: "https://golos.sh/blog",
+    url: "https://www.golos.sh/blog",
   },
 };
 
 const posts = [
   {
     href: "/vs/wisprflow",
-    title: "Golos vs WisprFlow — Free Open-Source Alternative",
-    date: "Feb 26, 2026",
+    title: "Golos vs Wispr Flow — An Open-Source macOS CLI Alternative",
+    date: "Dec 1, 2026",
     summary:
-      "WisprFlow charges $8-24/mo for voice-to-text. Golos does the same thing for free. Here's how they compare.",
+      "Compare API costs, supported platforms, cloud processing, and terminal workflows before choosing a dictation tool.",
   },
   {
     href: "/vs/superwhisper",
