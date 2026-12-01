@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     "Complete CLI reference for Golos — commands, flags, dictionary, configuration, hotkeys, and environment variables.",
   alternates: {
-    canonical: "https://golos.sh/docs",
+    canonical: "https://www.golos.sh/docs",
   },
   openGraph: {
     title: "Docs | Golos",
     description:
       "Complete CLI reference for Golos — commands, flags, dictionary, configuration, hotkeys, and environment variables.",
-    url: "https://golos.sh/docs",
+    url: "https://www.golos.sh/docs",
   },
 };
 

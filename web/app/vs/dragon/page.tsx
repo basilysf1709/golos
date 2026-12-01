@@ -21,12 +21,12 @@ export const metadata: Metadata = {
     "voice recognition software",
     "speech to text mac",
   ],
-  alternates: { canonical: "https://golos.sh/vs/dragon" },
+  alternates: { canonical: "https://www.golos.sh/vs/dragon" },
   openGraph: {
     title: "Golos vs Dragon Naturally Speaking — Free Alternative",
     description:
       "Golos is a free, open-source alternative to Dragon Naturally Speaking for macOS.",
-    url: "https://golos.sh/vs/dragon",
+    url: "https://www.golos.sh/vs/dragon",
   },
 };
 

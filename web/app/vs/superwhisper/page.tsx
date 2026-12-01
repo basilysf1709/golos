@@ -20,12 +20,12 @@ export const metadata: Metadata = {
     "whisper app replacement",
     "free dictation software",
   ],
-  alternates: { canonical: "https://golos.sh/vs/superwhisper" },
+  alternates: { canonical: "https://www.golos.sh/vs/superwhisper" },
   openGraph: {
     title: "Golos vs SuperWhisper — Free Open-Source Alternative",
     description:
       "Compare Golos and SuperWhisper for speech-to-text. Golos is free and open-source.",
-    url: "https://golos.sh/vs/superwhisper",
+    url: "https://www.golos.sh/vs/superwhisper",
   },
 };
 
