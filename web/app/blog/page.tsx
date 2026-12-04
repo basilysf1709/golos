@@ -16,6 +16,13 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/docs#mac-dictation-shortcut",
+    title: "Mac Dictation Shortcuts: Configure and Debug Golos",
+    date: "Dec 4, 2026",
+    summary:
+      "A source-checked workflow for hotkeys, microphone capture, cloud transcription, clipboard output, and dictionary edge cases.",
+  },
+  {
     href: "/vs/wisprflow",
     title: "Golos vs Wispr Flow — An Open-Source macOS CLI Alternative",
     date: "Dec 1, 2026",
