@@ -31,10 +31,10 @@ const posts = [
   },
   {
     href: "/vs/superwhisper",
-    title: "Golos vs SuperWhisper — Free Open-Source Alternative",
+    title: "Golos vs Superwhisper — Cloud CLI or Local Dictation?",
     date: "Feb 26, 2026",
     summary:
-      "SuperWhisper uses local Whisper models for dictation. Golos takes a different approach with cloud-based Deepgram. Here's the full comparison.",
+      "Updated December 7: compare local and cloud processing, free plans and API costs, and a source-checked dictionary migration example.",
   },
   {
     href: "/vs/dragon",
