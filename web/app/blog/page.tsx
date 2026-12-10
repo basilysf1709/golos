@@ -38,10 +38,10 @@ const posts = [
   },
   {
     href: "/vs/dragon",
-    title: "Golos vs Dragon Naturally Speaking — Free Alternative",
+    title: "Dragon Dictation on Mac: When Golos Is an Alternative",
     date: "Feb 26, 2026",
     summary:
-      "Dragon has been the dictation standard for decades, but it's expensive and discontinued on Mac. Golos is a free, modern alternative.",
+      "Updated December 10: audit text expansions versus voice macros, migrate a TOML dictionary, and check platform, cloud-cost, and output constraints.",
   },
 ];
 
