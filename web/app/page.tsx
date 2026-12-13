@@ -41,12 +41,22 @@ export default function Home() {
           Golos
         </h1>
         <p className="mt-4 max-w-md text-lg text-neutral-400">
-          Hold a hotkey, speak, release. Your words get pasted.
+          Hold a hotkey to dictate on macOS. Release to paste your text.
         </p>
-        <p className="mt-2 text-sm text-neutral-500">
-          A free, open-source alternative to WisprFlow. macOS CLI powered by
-          Deepgram.
+        <p className="mt-3 max-w-md text-sm leading-relaxed text-neutral-400">
+          Golos is a free, open-source CLI. Running{" "}
+          <code>golos -output stdout</code> sends text to your terminal instead
+          of pasting it. Both modes stream audio to Deepgram, so you need an
+          internet connection and an API key. Transcription may cost extra.
         </p>
+        <div className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-neutral-300">
+          <Link href="/vs/wisprflow" className="underline hover:text-white">
+            Compare with Wispr Flow
+          </Link>
+          <Link href="/vs/superwhisper" className="underline hover:text-white">
+            Compare cloud and local dictation
+          </Link>
+        </div>
       </section>
 
       {/* Install */}

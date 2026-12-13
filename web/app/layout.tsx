@@ -8,6 +8,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 const siteUrl = "https://www.golos.sh";
+const description =
+  "Golos is a free, open-source macOS dictation CLI. Paste text or send it to stdout. Audio goes to Deepgram for transcription, which may incur API charges.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -15,8 +17,7 @@ export const metadata: Metadata = {
     default: "Golos - Voice to Text, Instantly",
     template: "%s | Golos",
   },
-  description:
-    "A free, open-source alternative to WisprFlow. Hold a hotkey, speak, release — your words get pasted. macOS CLI powered by Deepgram.",
+  description,
   keywords: [
     "speech to text",
     "voice to text",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     "push to talk",
     "dictation",
     "Deepgram",
-    "WisprFlow alternative",
+    "Wispr Flow alternative",
     "open source",
   ],
   authors: [{ name: "Basil Yusuf", url: "https://github.com/basilysf1709" }],
@@ -38,16 +39,14 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Golos",
     title: "Golos - Voice to Text, Instantly",
-    description:
-      "A free, open-source alternative to WisprFlow. Hold a hotkey, speak, release — your words get pasted.",
+    description,
     url: siteUrl,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Golos - Voice to Text, Instantly" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Golos - Voice to Text, Instantly",
-    description:
-      "A free, open-source alternative to WisprFlow. Hold a hotkey, speak, release — your words get pasted.",
+    description,
     images: ["/og.png"],
   },
   alternates: {
@@ -66,8 +65,7 @@ const jsonLd = {
     price: "0",
     priceCurrency: "USD",
   },
-  description:
-    "A free, open-source alternative to WisprFlow. Hold a hotkey, speak, release — your words get pasted. macOS CLI powered by Deepgram.",
+  description,
   url: "https://www.golos.sh",
   downloadUrl: "https://github.com/basilysf1709/golos",
   author: {
