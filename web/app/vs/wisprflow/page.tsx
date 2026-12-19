@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CopyBlock } from "../../copy-block";
 
-const title = "Golos vs Wispr Flow: an open-source macOS CLI alternative";
+const title = "Wispr Flow alternatives for Mac: Golos, Apple or Handy?";
 const description =
-  "Compare Golos and Wispr Flow for Mac dictation: API costs, supported platforms, cloud processing, hotkeys, dictionary replacements, and terminal output.";
+  "Compare Golos vs Wispr Flow, check whether Apple Dictation runs on your Mac offline, and try one editing task before switching to a CLI or local app.";
 
 export const metadata: Metadata = {
   title,
@@ -49,19 +49,67 @@ export default function VsWisprFlow() {
         }) }}
       />
       <header className="space-y-4">
-        <p className="text-sm font-medium text-green-400">Comparison · Updated December 1, 2026</p>
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Golos vs Wispr Flow</h1>
+        <p className="text-sm font-medium text-green-400">Comparison · Updated December 19, 2026</p>
+        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Wispr Flow alternatives for Mac: Golos, Apple Dictation or Handy?</h1>
         <p className="text-neutral-400">
-          Choose Golos if you want an open-source macOS dictation CLI with your own
-          Deepgram API key. Choose Wispr Flow if you prefer a packaged app with
-          polished-text dictation and support beyond the Mac. Golos has no software
-          subscription, but cloud transcription can cost money; Wispr Flow has both
-          free and paid plans. They solve a similar input problem with different workflows.
+          For occasional notes, try Apple Dictation first. For offline speech
+          recognition, consider Handy. Choose Golos for a Mac terminal workflow
+          with cloud transcription. Keep Wispr Flow if its editing saves you
+          more work than switching would.
         </p>
       </header>
 
       <section className="space-y-4">
-        <h2 className="text-xl font-semibold">What actually differs?</h2>
+        <h2 className="text-xl font-semibold">What do you want to change?</h2>
+        <dl className="space-y-4 text-sm text-neutral-400">
+          <div>
+            <dt className="font-medium text-neutral-100">Stop paying for short notes</dt>
+            <dd>
+              Try dictating into Notes with <a className="underline" href="https://support.apple.com/en-gb/guide/mac-help/mh40584/mac">Apple Dictation</a>.
+              If you prefer Flow&apos;s cleanup, check whether its free weekly
+              allowance covers your normal week before replacing it.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-medium text-neutral-100">Keep speech recognition on the Mac</dt>
+            <dd>
+              Open System Settings → Keyboard → Dictation. Check whether your Mac
+              says it processes general dictation on-device or needs internet.
+              That notice doesn&apos;t cover search boxes. If you need a separate
+              offline app, <a className="underline" href="https://github.com/cjpais/handy">Handy</a> runs
+              recognition locally. Golos sends audio to Deepgram even in stdout mode.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-medium text-neutral-100">Control output from a terminal</dt>
+            <dd>
+              With <Link className="underline" href="/docs#getting-started">Golos set up</Link>,
+              run <code>golos --output stdout</code> instead of pasting into the
+              focused app. Expect status messages alongside text. The CLI is
+              MIT-licensed, but Deepgram usage may cost money.
+            </dd>
+          </div>
+        </dl>
+        <div className="space-y-2 rounded-lg border border-neutral-800 p-4 text-sm text-neutral-400">
+          <h3 className="font-medium text-neutral-100">Try the same correction before switching</h3>
+          <p>Say “Move the demo to Tuesday, sorry, Thursday at noon.”</p>
+          <p>
+            Target: “Move the demo to Thursday at noon.” This is the intended
+            note, not a measured transcript. Count the edits to remove the old
+            day and preserve the time. Compare Flow with your candidate in the
+            same editor, one app at a time. For Golos, use clipboard mode first,
+            then repeat in stdout mode to check where the text goes.
+          </p>
+          <p>
+            If Tuesday survives, don&apos;t add a global Tuesday-to-Thursday
+            replacement: it would also change correct dates. Keep Flow if it
+            handles your corrections reliably and the alternative needs manual edits.
+          </p>
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-xl font-semibold">Golos vs Wispr Flow</h2>
         <div className="overflow-x-auto rounded-lg border border-neutral-800">
           <table className="w-full text-left text-sm">
             <caption className="sr-only">Golos and Wispr Flow dictation comparison</caption>
@@ -106,7 +154,7 @@ export default function VsWisprFlow() {
           processing permanently free.
         </p>
         <p>
-          At the time of this update, <a className="underline" href="https://wisprflow.ai/pricing">Wispr Flow&apos;s pricing page</a> lists
+          <a className="underline" href="https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included">Wispr Flow&apos;s US plans</a> include
           a free plan with weekly limits and Pro at $15 per person per month, or
           $12 per person per month billed annually. Those are different billing
           commitments. Its free plan may be enough for occasional dictation; a
@@ -250,7 +298,7 @@ export default function VsWisprFlow() {
       <section className="space-y-3 text-sm text-neutral-400">
         <h2 className="text-xl font-semibold text-neutral-100">Sources and review scope</h2>
         <p>
-          Reviewed December 1, 2026 against the
+          Shortlist and US plans checked December 19, 2026. Original comparison reviewed December 1, 2026 against the
           <a className="underline" href="https://github.com/basilysf1709/golos/tree/757ab83"> Golos source</a>,
           <a className="underline" href="https://wisprflow.ai/"> Wispr Flow product page</a>,
           <a className="underline" href="https://wisprflow.ai/pricing"> Wispr Flow pricing</a>, and
