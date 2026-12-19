@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CopyBlock } from "../../copy-block";
 
-const title = "Wispr Flow alternatives for Mac: Golos, Apple or Handy?";
+const title = "Golos vs Wispr Flow: Mac alternatives for dictation";
 const description =
   "Compare Golos vs Wispr Flow, check whether Apple Dictation runs on your Mac offline, and try one editing task before switching to a CLI or local app.";
 
@@ -298,7 +298,9 @@ export default function VsWisprFlow() {
       <section className="space-y-3 text-sm text-neutral-400">
         <h2 className="text-xl font-semibold text-neutral-100">Sources and review scope</h2>
         <p>
-          Shortlist and US plans checked December 19, 2026. Original comparison reviewed December 1, 2026 against the
+          Shortlist checked December 19, 2026 against the Apple and Handy guides
+          linked above and <a className="underline" href="https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included">Wispr Flow&apos;s US plan details</a>.
+          Original comparison reviewed December 1, 2026 against the
           <a className="underline" href="https://github.com/basilysf1709/golos/tree/757ab83"> Golos source</a>,
           <a className="underline" href="https://wisprflow.ai/"> Wispr Flow product page</a>,
           <a className="underline" href="https://wisprflow.ai/pricing"> Wispr Flow pricing</a>, and
